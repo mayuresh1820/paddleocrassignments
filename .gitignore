@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+*.egg
+*.whl
+.env
+envpaddle/
+envfuzz/
+
+# VSCode / IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.sqlite
+
+# OS files
+Thumbs.db
+.DS_Store
+ehthumbs.db
+desktop.ini
+
+# Output files
+pdf_images/
+first_page_extracted.xlsx
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
